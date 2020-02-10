@@ -71,6 +71,8 @@ spec.bin用于保存每个词典独立的配置。
 &emsp;&emsp;单实例浮动搜索：也只有一个。通过分享、监听版监听启动的的是单实例浮动搜索，反复启动不会造成内存波动和重复读盘，节省资源。  
 &emsp;&emsp;多实例浮动搜索：通过民间的 ColorDict 接口或者系统的文字处理接口启动的是多实例浮动搜索。多实例浮动搜索会附着在调用者上面，层层相叠。调用者可能是第三方软件，也可以是单/多实例的浮动搜索，抑或是主程序。  
 
+&emsp;&emsp;浮动搜索主要用来配合其他阅读器软件，比如：静读天下、ezpdfreadr、浏览器等。
+
 ![image](https://raw.githubusercontent.com/wiki/KnIfER/PlainDictionaryAPP/IMG/提示方法.jpg)  
 
 
