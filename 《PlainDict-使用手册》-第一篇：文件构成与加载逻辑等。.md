@@ -76,6 +76,8 @@ spec.bin用于保存每个词典独立的配置。
 
 ![image](https://raw.githubusercontent.com/wiki/KnIfER/PlainDictionaryAPP/IMG/提示方法.jpg)  
 
+&emsp;&emsp;注意，要想使用安卓的分享调用浮动搜索，必须先在设置中将分享目标设为浮动搜索。
+
 
 
 
