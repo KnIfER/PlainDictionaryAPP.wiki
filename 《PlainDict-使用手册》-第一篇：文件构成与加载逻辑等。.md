@@ -18,7 +18,7 @@
 
 ### 三、各词典配置、重载页面、书签的保存位置。
 
-* (3.3以前) 旧保存路径：`/sdcard/PLOD/bmDBs/.词典[相对路径](#1-%E8%AF%8D%E5%85%B8%E7%9B%B8%E5%AF%B9%E8%B7%AF%E5%BE%84)/` 文件夹下的 bookmarks.sql 与 spec.bin。  
+* (3.3以前) 旧保存路径：`/sdcard/PLOD/bmDBs/.词典相对路径/` 文件夹下的 bookmarks.sql 与 spec.bin。  
 ```
 例1:/sdcard/PLOD/bmDBs/.星辰变.txt/bookmarks.sql  
 例2:/sdcard/PLOD/bmDBs/.storage.emualted.0.download.星辰变.txt/bookmarks.sql  
