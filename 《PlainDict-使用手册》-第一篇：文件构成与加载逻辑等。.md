@@ -51,7 +51,7 @@ spec.bin用于保存每个词典独立的配置。
 
 #### [2] 文件浏览器隐藏功能：
 &emsp;&emsp;长按左上角的文件夹图标可呼出底栏，长按底栏“三个点”可迅速导航至文件夹与文件的分界线。  
-&emsp;&emsp;点击文件夹图标切换显示或隐藏收藏夹。
+&emsp;&emsp;点击文件夹图标来显示或隐藏收藏夹。
 
 #### [3] 缓冲组文件：
 &emsp;&emsp;`/sdcard/Android/data/com.knziha.plod.plaindict/files/default.txt`  
