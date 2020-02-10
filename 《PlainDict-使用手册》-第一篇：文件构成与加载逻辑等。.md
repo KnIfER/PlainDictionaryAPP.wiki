@@ -8,9 +8,9 @@
 
 
 ### 二、词典管理。
-&emsp;&emsp;在词典管理中心修改排序。“[全部词典](#4-%E5%85%A8%E9%83%A8%E8%AF%8D%E5%85%B8%E6%96%87%E4%BB%B6sdcardplodconfigmdlibstxt)”会记录添加过的所有词典。  
-&emsp;&emsp;[分组配置](#5-%E5%88%86%E7%BB%84%E6%96%87%E4%BB%B6sdcardplodconfigset)一律保存在“/sdcard/PLOD/CONFIG/”文件夹下，为多个文本文件。  
-&emsp;&emsp;分组配置不仅记录了词典的[相对或绝对路径](#1-%E8%AF%8D%E5%85%B8%E7%9B%B8%E5%AF%B9%E8%B7%AF%E5%BE%84)，还通过[:F:A:C:Z:H]前缀记录着词典的角色功能，分别为：构词库、发音库、点译词库、默认折叠、隐藏词典。  
+&emsp;&emsp;在词典管理中心修改排序。“[全部词典](#4-%E5%85%A8%E9%83%A8%E8%AF%8D%E5%85%B8%E6%96%87%E4%BB%B6sdcardplodconfigmdlibstxt)”会记录所有添加过的词典。  
+&emsp;&emsp;[分组配置](#5-%E5%88%86%E7%BB%84%E6%96%87%E4%BB%B6sdcardplodconfigset)一律保存在“/sdcard/PLOD/CONFIG/”文件夹下，是多个文本文件。  
+&emsp;&emsp;分组配置不仅记录了词典的[相对或绝对路径](#1-%E8%AF%8D%E5%85%B8%E7%9B%B8%E5%AF%B9%E8%B7%AF%E5%BE%84)，还通过[:F:A:C:Z:H]前缀记录着各个词典的角色功能，5个字母分别代表：构词库、发音库、点译词库、默认折叠、隐藏词典。  
 &emsp;&emsp;批量操作示意图：  
 ![image](https://raw.githubusercontent.com/wiki/KnIfER/PlainDictionaryAPP/IMG/词典管理器长按.jpg)  
 
@@ -67,11 +67,11 @@ spec.bin用于保存每个词典独立的配置。
 &emsp;&emsp;主程序在修改分组时，会将分组写入至缓冲组。提交时，才会写回分组文件。  
 
 #### [6] 主程序和浮动搜索：
-&emsp;&emsp;主程序是主界面，只启动一个。浮动搜索可相层叠启动。  
-&emsp;&emsp;单实例浮动搜索：也只有一个。通过分享、监听版监听启动的的是单实例浮动搜索，反复启动不会造成内存波动和重复读盘，节省资源。  
-&emsp;&emsp;多实例浮动搜索：通过民间的 ColorDict 接口或者系统的文字处理接口启动的是多实例浮动搜索。多实例浮动搜索会附着在调用者上面，层层相叠。调用者可能是第三方软件，也可以是单/多实例的浮动搜索，抑或是主程序。  
+&emsp;&emsp;主程序是主界面，只启动一个。而浮动搜索可相层叠启动。  
+&emsp;&emsp;单实例浮动搜索：也只有一个。通过分享、监听版监听启动的是单实例浮动搜索，反复启动单实例不会造成内存波动和重复读盘，节省资源。  
+&emsp;&emsp;多实例浮动搜索：通过民间的 ColorDict 接口或者标准的文字处理接口启动的是多实例浮动搜索。多实例会附着在调用者上面，层层相叠。调用者可能是第三方软件，也可以是单/多实例的浮动搜索，抑或是主程序。  
 
-&emsp;&emsp;浮动搜索主要用来配合其他阅读器软件，比如：静读天下、ezpdfreadr、浏览器等。
+&emsp;&emsp;浮动搜索主要用来配合其他阅读器软件，比如：静读天下、ezpdfreadr、网络浏览器。
 
 ![image](https://raw.githubusercontent.com/wiki/KnIfER/PlainDictionaryAPP/IMG/提示方法.jpg)  
 
