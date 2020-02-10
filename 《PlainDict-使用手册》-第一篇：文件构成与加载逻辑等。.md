@@ -9,7 +9,7 @@
 
 ### 二、词典管理。
 &emsp;&emsp;在词典管理中心修改排序。“[全部词典](#4-%E5%85%A8%E9%83%A8%E8%AF%8D%E5%85%B8%E6%96%87%E4%BB%B6sdcardplodconfigmdlibstxt)”会记录添加过的所有词典。  
-[分组配置](#5-%E5%88%86%E7%BB%84%E6%96%87%E4%BB%B6sdcardplodconfigset)一律保存在“/sdcard/PLOD/CONFIG/”文件夹下，为多个文本文件。  
+&emsp;&emsp;[分组配置](#5-%E5%88%86%E7%BB%84%E6%96%87%E4%BB%B6sdcardplodconfigset)一律保存在“/sdcard/PLOD/CONFIG/”文件夹下，为多个文本文件。  
 &emsp;&emsp;分组配置不仅记录了词典的[相对或绝对路径](#1-%E8%AF%8D%E5%85%B8%E7%9B%B8%E5%AF%B9%E8%B7%AF%E5%BE%84)，还通过[:F:A:C:Z:H]前缀记录着词典的角色功能，分别为：构词库、发音库、点译词库、默认折叠、隐藏词典。  
 &emsp;&emsp;批量操作示意图：  
 ![image](https://raw.githubusercontent.com/wiki/KnIfER/PlainDictionaryAPP/IMG/词典管理器长按.jpg)  
