@@ -33,9 +33,18 @@ spec.bin用于保存每个词典独立的配置。
 ```
 例1:/sdcard/PLOD/bmDBs/.星辰变.txt/bookmarks.sql  
 例2:/sdcard/PLOD/bmDBs/.星辰变.txt/bookmarks.sql  
-```
+``` 
 
 &emsp;&emsp;**从此，不再分别对待不同位置的同名词典文件。**
+ 
+* (3.5以后) 新配置路径：  
+
+&emsp;&emsp;为减少文件碎片，更加谨慎地使用文件系统，故将各词典的 spec.bin 统一合并至`/sdcard/PLOD/bmDBs/.spec.bin`。  
+&emsp;&emsp;格式为：`文件名/[二进制数据]\n  `多行文件。  
+&emsp;&emsp;随着词典总数的增大而增大，100 个词典文件产生约 10kb 数据。  
+&emsp;&emsp;重命名、同时修改多个词典配置时，重写所有数据。只修改一个词典配置时，使用随机读写修改一小部分数据，写入操作只在切到桌面或任务管理器时统一发生。  
+&emsp;&emsp;和启动组一样，总配置缓存在内存，反复启动程序不重复读取。
+
 \
 \
 \
